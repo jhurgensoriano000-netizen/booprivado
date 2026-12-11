@@ -1,0 +1,13 @@
+package com.bolirana.smart.serial
+
+enum class LedMode(val cmd: String) {
+    NORMAL("LED:NORMAL"),
+    ACIERTO("LED:ACIERTO"),
+    MONONA("LED:MONONA"),
+    BLANQUEADA("LED:BLANQUEADA"),
+    COLOR_AZUL("LED:COLOR_AZUL"),
+    COLOR_VERDE("LED:COLOR_VERDE"),
+    COLOR_ROJO("LED:COLOR_ROJO"),
+    COLOR_MORADO("LED:COLOR_MORADO"),
+    APAGADO("LED:APAGADO")
+}
